@@ -2,7 +2,7 @@
 
 💻 **Software Engineer**
 
-I'm a passionate developer in constant evolution, currently **specializing in Blockchain Development**. With a strong background in **backend development**, I focus on building efficient, scalable, and secure solutions in the **Web3 ecosystem**.
+I'm a passionate developer in constant evolution. With solid experience in backend and frontend development, I focus on building efficient, scalable, and secure web applications.
 
 ---
 
@@ -20,4 +20,5 @@ I'm a passionate developer in constant evolution, currently **specializing in Bl
 
 ## 🧠 Always Learning, Always Building
 
-I’m constantly growing and embracing new challenges, with a focus on creating **high-quality, performant, and secure software**. I believe in writing clean, maintainable code and building future-proof solutions.
+I’m constantly improving my skills and embracing new challenges across the entire application stack — from backend architecture and APIs to frontend integration and performance.
+I value clean, maintainable code and enjoy building high-quality, scalable, and reliable software.
