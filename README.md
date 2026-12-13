@@ -22,7 +22,7 @@ event-driven architecture · asynchronous processing
 
 $ stack --day-to-day
 elixir · phoenix · ecto · liveview · postgresql · clickhouse
-redis · oban · docker · redpanda · html · css
+redis · oban · kafka · redpanda · docker · html · css
 ```
 
 I'm a **Full Stack Software Engineer** focused on building reliable, scalable, and maintainable applications. I work across both **backend and frontend development**, using technologies such as Elixir, Phoenix, HTML, and CSS.
@@ -36,7 +36,7 @@ I care about writing clean, maintainable code and designing software that remain
 - 🔭 **Working on:** full stack development and scalable backend systems with Elixir
 - ⚙️ **Interests:** distributed systems, event-driven architecture, frontend development and system reliability
 - 💻 **Frontend:** HTML, CSS and web development
-- 💬 **Ask me about:** Elixir, Phoenix, Ecto, LiveView, HTML, CSS, PostgreSQL, ClickHouse, Redis and backend architecture
+- 💬 **Ask me about:** Elixir, Phoenix, Ecto, LiveView, HTML, CSS, PostgreSQL, ClickHouse, Redis, Kafka and backend architecture
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:1F6FEB,100:0D1117" width="100%" alt="" />
 
@@ -50,8 +50,11 @@ I care about writing clean, maintainable code and designing software that remain
 **Frontend**<br>
 [![Frontend](https://skillicons.dev/icons?i=html,css&theme=dark)](https://github.com/ViniluzCX?tab=repositories)
 
-**Backend and data**<br>
-[![Backend](https://skillicons.dev/icons?i=phoenix,postgres,clickhouse&theme=dark)](https://github.com/ViniluzCX?tab=repositories)
+**Backend and databases**<br>
+[![Backend](https://skillicons.dev/icons?i=phoenix,postgres,redis&theme=dark)](https://github.com/ViniluzCX?tab=repositories)
+
+**Messaging and streaming**<br>
+[![Messaging](https://skillicons.dev/icons?i=kafka&theme=dark)](https://github.com/ViniluzCX?tab=repositories)
 
 **Infrastructure and observability**<br>
 [![Infra](https://skillicons.dev/icons?i=docker,git,github,prometheus,grafana&theme=dark)](https://github.com/ViniluzCX?tab=repositories)
@@ -64,8 +67,8 @@ I care about writing clean, maintainable code and designing software that remain
 - **Backend:** Elixir, Phoenix, Ecto, Phoenix LiveView, Node.js
 - **Frontend:** HTML, CSS
 - **Databases:** PostgreSQL, ClickHouse, Redis
+- **Messaging and streaming:** Apache Kafka, Redpanda
 - **Asynchronous processing:** Oban, background jobs, event processing and data pipelines
-- **Messaging and distributed systems:** Redpanda, event-driven communication and service integration
 - **Also:** Python, Solidity, Prometheus, Grafana
 - **Engineering practices:** automated testing, API contracts (OpenAPI), architecture decision records, CI/CD, observability, clean code and maintainable architecture
 
