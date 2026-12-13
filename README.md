@@ -66,8 +66,8 @@ An event ingestion and history service that **never loses an accepted event**, a
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ViniluzCX&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViniluzCX&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=6" alt="Top languages" />
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=ViniluzCX&theme=tokyonight&hide_border=true&bg_color=0D1117&show_icons=true&hide=stars,prs,issues,contribs&hide_rank=true&commits_year=2026&custom_title=Commits%20in%202026&card_width=330" alt="Commits in 2026" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViniluzCX&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=4&hide=clojure,html" alt="Top languages" />
 
 </div>
 
