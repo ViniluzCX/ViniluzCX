@@ -1,7 +1,4 @@
  <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0D1117,50:161B22,100:1F6FEB&text=Vinicius%20Cavalheiro&fontSize=44&fontColor=E6EDF3&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer&descAlignY=58&descSize=18&descColor=8B949E" alt="Vinicius Cavalheiro, Full Stack Software Engineer" />
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vinicius%20Cavalheiro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/vinicius-cavalheiro-martins-da-luz-5449a2332/)
 [![GitHub](https://img.shields.io/badge/GitHub-ViniluzCX-30363D?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/ViniluzCX)
 
