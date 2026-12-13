@@ -1,4 +1,5 @@
- <div align="center">
+<div align="center">
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vinicius%20Cavalheiro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/vinicius-cavalheiro-martins-da-luz-5449a2332/)
 [![GitHub](https://img.shields.io/badge/GitHub-ViniluzCX-30363D?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/ViniluzCX)
 
@@ -78,7 +79,3 @@ I care about writing clean, maintainable code and designing software that remain
 I'm always up for a conversation about full stack development, backend engineering, Elixir, distributed systems, scalable architectures, and building reliable software.
 
 The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/vinicius-cavalheiro-martins-da-luz-5449a2332/).
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0D1117,50:161B22,100:1F6FEB&section=footer" alt="" />
-</div>
