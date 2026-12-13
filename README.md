@@ -20,8 +20,6 @@ service to how it is deployed and observed.
 
 - 🔭 **Working on:** backend systems in Elixir
 - 💬 **Ask me about:** Elixir, Phoenix, Ecto, LiveView, PostgreSQL, ClickHouse
-- ⚡ **Fun fact:** I try to write down *why* I build things the way I do
-
 ---
 
 ## 🛠️ Tech stack
@@ -43,24 +41,6 @@ service to how it is deployed and observed.
 - **Practices:** automated tests, API contracts (OpenAPI), architecture decision records, CI
 
 </details>
-
----
-
-## 🚀 Projects
-
-### [event-tracker](https://github.com/ViniluzCX/event-tracker)
-An event ingestion and history service that **never loses an accepted event**, and can answer
-*"what did the system know at that time?"*
-
-- **Elixir / Phoenix** API with a transactional inbox (PostgreSQL), **Oban** delivery with retries,
-  per-service rate limiting and API keys.
-- A **Clojure + Datomic** event store for temporal queries and entity state.
-- **Observability**: JSON logs, Prometheus metrics and a Grafana dashboard.
-- Documented with OpenAPI contracts and architecture decision records, with tests run in CI.
-
-`Elixir` `Phoenix` `Oban` `PostgreSQL` `Docker` `Clojure` `Datomic` `Prometheus` `Grafana`
-
----
 
 ## 📫 Let's connect
 
